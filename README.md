@@ -1,3 +1,5 @@
+
+## Authenticator
 # Compile methods
 g++ -o TOTP TOTP.cpp -std=c++17
 ./TOTP JBSWY3DPEHPK3PXP (test secret)
